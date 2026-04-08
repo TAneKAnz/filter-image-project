@@ -1,0 +1,13 @@
+# Personal test photos (do not publish)
+captured_images/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
